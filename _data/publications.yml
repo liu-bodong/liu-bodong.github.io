@@ -1,0 +1,19 @@
+# Newest first. Placeholder entries — replace with real ones.
+# `authors` is plain text; wrap your own name in ** ** to bold it.
+- title: "Placeholder Paper Title: A Study of Something Interesting"
+  authors: "**Bodong Liu**, Coauthor One, Coauthor Two"
+  venue: "Conference Name (CONF)"
+  year: 2026
+  links:
+    - name: arXiv
+      url: "#"
+    - name: Code
+      url: "#"
+
+- title: "Another Placeholder Paper on Reinforcement Learning"
+  authors: "Coauthor One, **Bodong Liu**, Advisor Name"
+  venue: "Workshop Name @ Conference"
+  year: 2025
+  links:
+    - name: PDF
+      url: "#"

@@ -1,18 +1,68 @@
 ---
 layout: default
+scripts:
+  - scramble.js
+  - ascii.js
 ---
 
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post">
+<section class="hero">
+  <div class="hero-text">
+    <h1 class="hero-name" aria-label="Bodong Liu (刘博栋)">
+      <span id="name-scramble" data-names="Bodong Liu|刘博栋" aria-hidden="true">Bodong Liu</span>
+    </h1>
 
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
+    <p class="intro">
+      Hi! I'm a CS undergraduate at Cornell University, interested in deep learning and
+      reinforcement learning. Outside of research I enjoy reading and movies, and I swim,
+      play badminton, and fence.
+    </p>
 
-      <div class="entry">
-        {{ post.excerpt }}
+    <ul class="education">
+      {% for e in site.data.education %}
+      <li>
+        <span class="edu-school">{{ e.school }}</span> — {{ e.degree }}{% if e.note %}, {{ e.note }}{% endif %}
+        <span class="edu-years">{{ e.years }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+
+    <p class="contact">
+      <a href="mailto:bl576@cornell.edu">bl576@cornell.edu</a>
+      <span class="sep">/</span>
+      <a href="https://github.com/liu-bodong">GitHub</a>
+    </p>
+  </div>
+
+  <div class="ascii-frame">
+    <pre id="ascii-canvas" class="ascii-canvas" aria-hidden="true"></pre>
+  </div>
+</section>
+
+<section class="section" id="publications">
+  <h2 class="section-title">Publications</h2>
+  <ol class="pub-list">
+    {% for p in site.data.publications %}
+    <li class="pub">
+      <div class="pub-title">{{ p.title }}</div>
+      <div class="pub-authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+      <div class="pub-meta">
+        <span class="pub-venue">{{ p.venue }}, {{ p.year }}</span>
+        {% for l in p.links %}<a class="pub-link" href="{{ l.url }}">[{{ l.name }}]</a>{% endfor %}
       </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
 
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
-  {% endfor %}
-</div>
+<section class="section" id="latest">
+  <h2 class="section-title">Latest posts</h2>
+  <ul class="post-list">
+    {% for post in site.posts limit:3 %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+      <a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+  <a class="more-link" href="{{ site.baseurl }}/blog/">All posts →</a>
+</section>
