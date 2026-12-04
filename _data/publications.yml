@@ -18,14 +18,6 @@
     - name: arXiv
       url: "https://arxiv.org/abs/2610.35868"
 
-- title: "DeltaPRM: Rollout-Free Automatic Process Rewards via Answer Likelihood Gain for Retrieval Agents"
-  authors: "Joia Zhang, **Bodong Liu**, Saebyeol Shin, Jin Peng Zhou, Chao Wan, Dongyoung Go, Kilian Q. Weinberger"
-  venue: "Under review at ICLR"
-  year: 2027
-  links:
-    - name: OpenReview
-      url: "https://openreview.net/forum?id=1uKiakJHan"
-
 - title: "Knowing When Not to Help: Active Estimation of Human Reachability for Just-Right Robot Assistance"
   authors: "Ziang Liu<sup>*</sup>, Yunting Yan<sup>*</sup>, Christy Cheung<sup>†</sup>, Tailai Ying<sup>†</sup>, **Bodong Liu**<sup>†</sup>, Shiqin Tong, Alexander Orkwis, Katherine Dimitropoulou, Tapomayukh Bhattacharjee"
   note: "<sup>*</sup>, <sup>†</sup> Equal contribution"
