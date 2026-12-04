@@ -45,6 +45,7 @@ scripts:
     <li class="pub">
       <div class="pub-title">{{ p.title }}</div>
       <div class="pub-authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+      {% if p.note %}<div class="pub-note">{{ p.note }}</div>{% endif %}
       <div class="pub-meta">
         <span class="pub-venue">{{ p.venue }}, {{ p.year }}</span>
         {% for l in p.links %}<a class="pub-link" href="{{ l.url }}">[{{ l.name }}]</a>{% endfor %}
