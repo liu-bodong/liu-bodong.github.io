@@ -1,6 +1,14 @@
 # Newest first. Synced with the publications section of the resume.
 # `authors` is Markdown/HTML; wrap your own name in ** ** to bold it.
 # Optional `note` is shown under the authors (e.g. equal-contribution marks).
+- title: "DeltaPRM: Rollout-Free Automatic Process Rewards via Answer Likelihood Gain for Retrieval Agents"
+  authors: "Joia Zhang, **Bodong Liu**, Saebyeol Shin, Jin Peng Zhou, Chao Wan, Dongyoung Go, Kilian Q. Weinberger"
+  venue: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  links:
+    - name: OpenReview
+      url: "https://openreview.net/forum?id=1uKiakJHan"
+
 - title: "Reducing Order Sensitivity in Decision Models"
   authors: "**Bodong Liu**, Dongyoung Go, Sofian Zalouk, Kilian Q. Weinberger"
   venue: "arXiv preprint"
